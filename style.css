@@ -1,0 +1,458 @@
+:root {
+  color-scheme: light;
+  --ink: #172a3a;
+  --muted: #526779;
+  --blue: #145da0;
+  --blue-dark: #0c477e;
+  --blue-pale: #edf5fb;
+  --line: #d6e0e8;
+  --paper: #ffffff;
+  --surface: #f7fafc;
+  --focus: #e19a27;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+a {
+  color: var(--blue-dark);
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--blue);
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.container {
+  width: min(100% - 40px, 960px);
+  margin-inline: auto;
+}
+
+.skip-link {
+  position: absolute;
+  top: -60px;
+  left: 16px;
+  z-index: 2;
+  padding: 8px 12px;
+  background: var(--paper);
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+.site-header {
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.header-inner,
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 68px;
+}
+
+.brand {
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+}
+
+nav a {
+  padding: 7px 0;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+nav a[aria-current="page"] {
+  color: var(--blue-dark);
+  font-weight: 700;
+  box-shadow: inset 0 -2px var(--blue);
+}
+
+.intro-section {
+  padding: 76px 0 56px;
+  border-bottom: 1px solid var(--line);
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.25;
+}
+
+h1 {
+  margin-bottom: 14px;
+  font-size: 42px;
+}
+
+h2 {
+  margin-bottom: 20px;
+  font-size: 27px;
+}
+
+h3 {
+  margin-bottom: 8px;
+  font-size: 20px;
+}
+
+.intro-lead {
+  max-width: 700px;
+  margin-bottom: 28px;
+  color: var(--muted);
+  font-size: 19px;
+}
+
+.quick-facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 760px;
+  margin-bottom: 28px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.quick-facts p {
+  display: grid;
+  gap: 2px;
+  margin: 0;
+  padding: 15px 18px 15px 0;
+}
+
+.quick-facts strong,
+dt {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.quick-facts span {
+  font-size: 16px;
+}
+
+.quick-facts small {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.button {
+  min-height: 42px;
+  padding: 9px 16px;
+  border: 0;
+  border-radius: 3px;
+  background: var(--blue);
+  color: var(--paper);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: var(--blue-dark);
+}
+
+.welcome-message {
+  width: fit-content;
+  margin: 16px 0 0;
+  padding: 10px 14px;
+  border-left: 3px solid var(--blue);
+  background: var(--blue-pale);
+}
+
+.content-section {
+  padding: 38px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.section-heading {
+  margin-bottom: 20px;
+}
+
+.section-heading h2 {
+  margin-bottom: 0;
+}
+
+.page-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 36px;
+}
+
+.page-link-item {
+  padding-top: 16px;
+  border-top: 2px solid var(--blue);
+}
+
+.page-link-item p,
+.project-item p,
+.page-title > p:last-child {
+  margin-bottom: 0;
+  color: var(--muted);
+}
+
+.project-list {
+  margin: 0 0 16px;
+  padding-left: 20px;
+}
+
+.compact-list li {
+  padding: 5px 0;
+}
+
+.compact-list strong {
+  display: inline-block;
+  min-width: 130px;
+}
+
+.compact-list span {
+  color: var(--muted);
+}
+
+.text-link {
+  font-weight: 700;
+}
+
+.page-content {
+  padding-bottom: 30px;
+}
+
+.page-title {
+  padding: 54px 0 34px;
+  border-bottom: 1px solid var(--line);
+}
+
+.page-title h1 {
+  margin-bottom: 8px;
+}
+
+.page-title > p:last-child {
+  margin-bottom: 0;
+}
+
+.page-content .content-section {
+  padding: 32px 0;
+}
+
+.page-content .content-section > h2 {
+  margin-bottom: 18px;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 32px;
+  margin: 0;
+}
+
+.detail-grid div {
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+dt {
+  margin-bottom: 4px;
+}
+
+dd {
+  margin: 0;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  vertical-align: top;
+}
+
+thead th {
+  background: var(--blue-pale);
+  color: var(--ink);
+  font-size: 14px;
+}
+
+tbody th {
+  width: 25%;
+  background: var(--surface);
+  font-weight: 700;
+}
+
+.project-item {
+  padding: 18px 0;
+  border-top: 1px solid var(--line);
+}
+
+.project-item h3 {
+  margin-bottom: 5px;
+}
+
+.project-item .project-subtitle {
+  margin-bottom: 8px;
+  color: var(--blue-dark);
+  font-weight: 700;
+}
+
+.project-item p + p {
+  margin-top: 8px;
+}
+
+.biodata-table tbody th {
+  width: 32%;
+}
+
+.site-footer {
+  margin-top: 24px;
+  background: var(--surface);
+}
+
+.footer-inner {
+  min-height: 64px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.footer-inner p {
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .container {
+    width: min(100% - 32px, 960px);
+  }
+
+  .header-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
+    padding: 14px 0;
+  }
+
+  nav {
+    gap: 8px 20px;
+  }
+
+  .intro-section {
+    padding: 52px 0 40px;
+  }
+
+  h1 {
+    font-size: 35px;
+  }
+
+  .quick-facts {
+    grid-template-columns: 1fr;
+  }
+
+  .quick-facts p {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .quick-facts p:last-child {
+    border-bottom: 0;
+  }
+
+  .page-links,
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .page-links {
+    gap: 22px;
+  }
+
+  .compact-list strong {
+    display: block;
+  }
+
+  th,
+  td {
+    min-width: 125px;
+    padding: 10px;
+  }
+
+  .biodata-table tbody th {
+    min-width: 145px;
+  }
+
+  .footer-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2px;
+    padding: 12px 0;
+  }
+}
+
+@media print {
+  .site-header,
+  .site-footer,
+  .skip-link {
+    display: none;
+  }
+
+  .container {
+    width: 100%;
+  }
+
+  .page-content .content-section,
+  .page-title {
+    break-inside: avoid;
+  }
+}
